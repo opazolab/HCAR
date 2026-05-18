@@ -1,0 +1,1 @@
+Here you will find the files associated with the results presented in our article entitled “Evolutionary History and Functional Divergence of Hydroxycarboxylic Acid Receptors in Primates,” published in Genome Biology and Evolution. The file names are intended to provide a clear correspondence with the figures presented in the article.
