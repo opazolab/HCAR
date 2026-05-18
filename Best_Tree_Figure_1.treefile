@@ -1,0 +1,138 @@
+#NEXUS
+begin taxa;
+	dimensions ntax=36;
+	taxlabels
+	1Human_Chr12_HCAR2_500
+	1Human_Chr12_HCar3_500
+	Callithrix_jacchus_whitetuftedear_marmoset_Chr9_HCAR2_500
+	Carlito_syrichta_Philippine_tarsier_NW_007089393_HCar2_500
+	Cephalopachus_bancanus_Horsfield_s_tarsier_JAPVLO010000958_HCAR2_500
+	'Chlorocebus_sabaeus_Cercopithecus_sabaeus_XP_008003251.2_NW_023666037_HCAR2_500'
+	Daubentonia_madagascariensis_ayeaye_PVJZ01004575_HCAR2_500
+	Eulemur_rufifrons_Bennett_s_brown_lemur_Chr21_HCAR2_500bp
+	'Gorilla_gorilla_gorilla_western_lowland_gorilla_XP_004054118.3_Chr10_HCar_c_500'
+	'Gorilla_gorilla_gorilla_western_lowland_gorilla_XP_030872482.1_Chr10_HCAR_B_500'
+	Hoolock_leuconedys_eastern_hoolock_gibbon_JBHMFN010000015_HCAR2_500
+	Hoolock_leuconedys_eastern_hoolock_gibbon_JBHMFN010000015_HCAR3_500
+	Hylobates_agilis_agile_gibbon_CAUYOT010050145_HCar2_500
+	'Lemur_catta_Ringtailed_lemur_XP_045390877.1_Chr21_HCAR2_500'
+	'Macaca_fascicularis_crabeating_macaque_XP_005596077.4_Chr11_HCar_500'
+	Microcebus_murinus_gray_mouse_lemur_Chr21_HCAR2_500bp
+	Mirza_coquereli_Coquerel_s_mouse_lemur_PVHQ01011633_HCAR2_500bp
+	'Nomascus_leucogenys_northern_whitecheeked_gibbon_XP_012365594.1_Chr10_HCAR3_500'
+	'Nycticebus_coucang_slow_loris_XP_053445803.1_Chr4_HCar_500'
+	Otolemur_garnettii_smalleared_galago_NW_003852494_HCAR2_500
+	'Pan_paniscus_pygmy_chimpanzee_XP_003812178.2_Chr10_HCAR3_500'
+	'Pan_paniscus_pygmy_chimpanzee_XP_034790612.1_Chr10_HCAR2_500'
+	'Pan_troglodytes_chimpanzee_XP_009424760.5_Chr10_HCAR3_500'
+	'Pan_troglodytes_chimpanzee_XP_024203879.1_Chr10_HCAR2_500'
+	'Papio_anubis_olive_baboon_XP_003907367.4_Chr9_HCAR2_500'
+	Piliocolobus_tephrosceles_Ugandan_red_Colobus_Chr10_HCar2_500
+	Pithecia_pithecia_whitefaced_saki_JAPYXZ010000007_Chr7_500bp
+	'Pongo_abelii_Sumatran_orangutan_XP_003778197.3_Chr10_HCAR3_500'
+	'Pongo_abelii_Sumatran_orangutan_XP_024112531.1_Chr10_HCar2_500'
+	'Pongo_pygmaeus_Bornean_orangutan_XP_054297826.1_Chr10_HCAR2_500'
+	'Pongo_pygmaeus_Bornean_orangutan_XP_054297827.1_Chr10_HCAR3_500'
+	Propithecus_coquereli_Coquerel_s_sifaka_NW_012154285_HCAR2_500bp
+	'Rhinopithecus_roxellana_golden_snubnosed_monkey_XP_010366667.2_Chr10_HCar2_b_500'
+	'Sapajus_apella_tufted_capuchin_XP_032098702.1_NW_022436942_HCAR2_b_500'
+	'Symphalangus_syndactylus_siamang_XP_055095201.1_Chr13_HCAR_500'
+	'Symphalangus_syndactylus_siamang_XP_055095202.1_Chr13_HCAR3_500'
+;
+end;
+
+begin trees;
+	tree tree_1 = [&R] (1Human_Chr12_HCAR2_500:0.004399,('Pan_troglodytes_chimpanzee_XP_024203879.1_Chr10_HCAR2_500':0.005322,'Pan_paniscus_pygmy_chimpanzee_XP_034790612.1_Chr10_HCAR2_500':0.007333)[&label="/0.862/71"]:5.63E-4,('Gorilla_gorilla_gorilla_western_lowland_gorilla_XP_004054118.3_Chr10_HCar_c_500':0.00728,(((1Human_Chr12_HCar3_500:0.013064,('Pan_paniscus_pygmy_chimpanzee_XP_003812178.2_Chr10_HCAR3_500':0.003479,'Pan_troglodytes_chimpanzee_XP_009424760.5_Chr10_HCAR3_500':0.002647)[&label="/1/100"]:0.005193)[&label="/1/87"]:0.005281,'Gorilla_gorilla_gorilla_western_lowland_gorilla_XP_030872482.1_Chr10_HCAR_B_500':0.008263)[&label="/1/97"]:0.01107,((((Hoolock_leuconedys_eastern_hoolock_gibbon_JBHMFN010000015_HCAR2_500:0.001751,(Hoolock_leuconedys_eastern_hoolock_gibbon_JBHMFN010000015_HCAR3_500:0.005807,'Symphalangus_syndactylus_siamang_XP_055095202.1_Chr13_HCAR3_500':0.009121)[&label="/1/99"]:0.007598)[&label="/1/100"]:0.007153,(Hylobates_agilis_agile_gibbon_CAUYOT010050145_HCar2_500:0.004841,('Nomascus_leucogenys_northern_whitecheeked_gibbon_XP_012365594.1_Chr10_HCAR3_500':0.006892,'Symphalangus_syndactylus_siamang_XP_055095201.1_Chr13_HCAR_500':0.004896)[&label="/0.97/89"]:0.001053)[&label="/1/89"]:0.002891)[&label="/1/100"]:0.008195,(((('Chlorocebus_sabaeus_Cercopithecus_sabaeus_XP_008003251.2_NW_023666037_HCAR2_500':0.004866,('Papio_anubis_olive_baboon_XP_003907367.4_Chr9_HCAR2_500':0.003459,'Macaca_fascicularis_crabeating_macaque_XP_005596077.4_Chr11_HCar_500':0.002431)[&label="/0.901/69"]:0.00195)[&label="/1/96"]:0.003663,Piliocolobus_tephrosceles_Ugandan_red_Colobus_Chr10_HCar2_500:0.017257)[&label="/0.463/51"]:6.75E-4,'Rhinopithecus_roxellana_golden_snubnosed_monkey_XP_010366667.2_Chr10_HCar2_b_500':0.005563)[&label="/1/100"]:0.019466,(((Callithrix_jacchus_whitetuftedear_marmoset_Chr9_HCAR2_500:0.017933,'Sapajus_apella_tufted_capuchin_XP_032098702.1_NW_022436942_HCAR2_b_500':0.014219)[&label="/1/100"]:0.008012,Pithecia_pithecia_whitefaced_saki_JAPYXZ010000007_Chr7_500bp:0.014575)[&label="/1/100"]:0.029695,((Carlito_syrichta_Philippine_tarsier_NW_007089393_HCar2_500:0.011563,Cephalopachus_bancanus_Horsfield_s_tarsier_JAPVLO010000958_HCAR2_500:0.004369)[&label="/1/100"]:0.079763,((Daubentonia_madagascariensis_ayeaye_PVJZ01004575_HCAR2_500:0.032487,(((Eulemur_rufifrons_Bennett_s_brown_lemur_Chr21_HCAR2_500bp:0.013251,'Lemur_catta_Ringtailed_lemur_XP_045390877.1_Chr21_HCAR2_500':0.023348)[&label="/1/100"]:0.025751,(Microcebus_murinus_gray_mouse_lemur_Chr21_HCAR2_500bp:0.014224,Mirza_coquereli_Coquerel_s_mouse_lemur_PVHQ01011633_HCAR2_500bp:0.015034)[&label="/1/100"]:0.034955)[&label="/1/86"]:0.008542,Propithecus_coquereli_Coquerel_s_sifaka_NW_012154285_HCAR2_500bp:0.023605)[&label="/1/100"]:0.043027)[&label="/0.998/97",!rotate=true]:0.008112,('Nycticebus_coucang_slow_loris_XP_053445803.1_Chr4_HCar_500':0.022306,Otolemur_garnettii_smalleared_galago_NW_003852494_HCAR2_500:0.018963)[&label="/1/100"]:0.071424)[&label="/1/100",!rotate=true]:0.018255)[&label="/1/100",!rotate=true]:0.062153)[&label="/1/100",!rotate=true]:0.013449)[&label="/1/98",!rotate=true]:0.005916)[&label="/0.998/81",!rotate=true]:0.002647,(('Pongo_abelii_Sumatran_orangutan_XP_003778197.3_Chr10_HCAR3_500':7.78E-4,'Pongo_pygmaeus_Bornean_orangutan_XP_054297827.1_Chr10_HCAR3_500':6.76E-4)[&label="/1/100"]:0.018643,('Pongo_abelii_Sumatran_orangutan_XP_024112531.1_Chr10_HCar2_500':2.0E-6,'Pongo_pygmaeus_Bornean_orangutan_XP_054297826.1_Chr10_HCAR2_500':4.84E-4)[&label="/1/100"]:0.011211)[&label="/1/95"]:0.007577)[&label="/1/95"]:0.009078)[&label="/0.889/66",!rotate=true]:0.002197)[&label="/0.999/76"]:0.002069);
+end;
+
+begin figtree;
+	set appearance.backgroundColorAttribute="Default";
+	set appearance.backgroundColour=#ffffff;
+	set appearance.branchColorAttribute="User selection";
+	set appearance.branchColorGradient=false;
+	set appearance.branchLineWidth=1.0;
+	set appearance.branchMinLineWidth=0.0;
+	set appearance.branchWidthAttribute="Fixed";
+	set appearance.foregroundColour=#000000;
+	set appearance.hilightingGradient=false;
+	set appearance.selectionColour=#2d3680;
+	set branchLabels.colorAttribute="User selection";
+	set branchLabels.displayAttribute="Branch times";
+	set branchLabels.fontName="sansserif";
+	set branchLabels.fontSize=8;
+	set branchLabels.fontStyle=0;
+	set branchLabels.isShown=false;
+	set branchLabels.significantDigits=4;
+	set layout.expansion=0;
+	set layout.layoutType="RECTILINEAR";
+	set layout.zoom=0;
+	set legend.attribute=null;
+	set legend.fontSize=10.0;
+	set legend.isShown=false;
+	set legend.significantDigits=4;
+	set nodeBars.barWidth=4.0;
+	set nodeBars.displayAttribute=null;
+	set nodeBars.isShown=false;
+	set nodeLabels.colorAttribute="User selection";
+	set nodeLabels.displayAttribute="Node ages";
+	set nodeLabels.fontName="sansserif";
+	set nodeLabels.fontSize=8;
+	set nodeLabels.fontStyle=0;
+	set nodeLabels.isShown=false;
+	set nodeLabels.significantDigits=4;
+	set nodeShapeExternal.colourAttribute=null;
+	set nodeShapeExternal.isShown=false;
+	set nodeShapeExternal.minSize=10.0;
+	set nodeShapeExternal.scaleType=Width;
+	set nodeShapeExternal.shapeType=Circle;
+	set nodeShapeExternal.size=4.0;
+	set nodeShapeExternal.sizeAttribute=null;
+	set nodeShapeInternal.colourAttribute=null;
+	set nodeShapeInternal.isShown=false;
+	set nodeShapeInternal.minSize=10.0;
+	set nodeShapeInternal.scaleType=Width;
+	set nodeShapeInternal.shapeType=Circle;
+	set nodeShapeInternal.size=4.0;
+	set nodeShapeInternal.sizeAttribute=null;
+	set polarLayout.alignTipLabels=false;
+	set polarLayout.angularRange=0;
+	set polarLayout.rootAngle=0;
+	set polarLayout.rootLength=100;
+	set polarLayout.showRoot=true;
+	set radialLayout.spread=0.0;
+	set rectilinearLayout.alignTipLabels=false;
+	set rectilinearLayout.curvature=0;
+	set rectilinearLayout.rootLength=100;
+	set scale.offsetAge=0.0;
+	set scale.rootAge=1.0;
+	set scale.scaleFactor=1.0;
+	set scale.scaleRoot=false;
+	set scaleAxis.automaticScale=true;
+	set scaleAxis.fontSize=8.0;
+	set scaleAxis.isShown=false;
+	set scaleAxis.lineWidth=1.0;
+	set scaleAxis.majorTicks=1.0;
+	set scaleAxis.minorTicks=0.5;
+	set scaleAxis.origin=0.0;
+	set scaleAxis.reverseAxis=false;
+	set scaleAxis.showGrid=true;
+	set scaleBar.automaticScale=true;
+	set scaleBar.fontSize=10.0;
+	set scaleBar.isShown=true;
+	set scaleBar.lineWidth=1.0;
+	set scaleBar.scaleRange=0.0;
+	set tipLabels.colorAttribute="User selection";
+	set tipLabels.displayAttribute="Names";
+	set tipLabels.fontName="sansserif";
+	set tipLabels.fontSize=8;
+	set tipLabels.fontStyle=0;
+	set tipLabels.isShown=true;
+	set tipLabels.significantDigits=4;
+	set trees.order=false;
+	set trees.orderType="increasing";
+	set trees.rooting=true;
+	set trees.rootingType="User Selection";
+	set trees.transform=false;
+	set trees.transformType="cladogram";
+end;
+
